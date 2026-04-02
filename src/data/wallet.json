@@ -1,0 +1,123 @@
+{
+  "maxCardLimit": 1500,
+  "cardBalance": 17.3,
+  "noPaymentDue": {
+    "title": "No Payment Due",
+    "message": "You've paid your balance."
+  },
+  "transactions": [
+    {
+      "id": "t1",
+      "type": "Credit",
+      "status": "Pending",
+      "transactionName": "Apple",
+      "transactionDescription": "Card Number Used",
+      "authorizedBy": "Diana",
+      "dateISO": "REL:-1T12:30:00",
+      "amount": 14.06,
+      "pointsPercent": 3,
+      "iconKey": "apple"
+    },
+    {
+      "id": "t2",
+      "type": "Payment",
+      "status": "Approved",
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank Natio...",
+      "dateISO": "REL:-2T09:15:00",
+      "amount": 174.0,
+      "pointsPercent": 4,
+      "iconKey": "bank"
+    },
+    {
+      "id": "t3",
+      "type": "Credit",
+      "status": "Approved",
+      "transactionName": "Apple",
+      "transactionDescription": "Card Number Used",
+      "authorizedBy": "Diana",
+      "dateISO": "REL:-3T17:40:00",
+      "amount": 3.24,
+      "pointsPercent": 3,
+      "iconKey": "apple"
+    },
+    {
+      "id": "t4",
+      "type": "Payment",
+      "status": "Approved",
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank Natio...",
+      "dateISO": "REL:-5T13:05:00",
+      "amount": 99.71,
+      "pointsPercent": 2,
+      "iconKey": "bank"
+    },
+    {
+      "id": "t5",
+      "type": "Payment",
+      "status": "Approved",
+      "transactionName": "Payment",
+      "transactionDescription": "From JPMorgan Chase Bank Natio...",
+      "dateISO": "REL:-6T11:20:00",
+      "amount": 73.58,
+      "pointsPercent": 2,
+      "iconKey": "bank"
+    },
+    {
+      "id": "t6",
+      "type": "Credit",
+      "status": "Approved",
+      "transactionName": "IKEA",
+      "transactionDescription": "Round Rock, TX",
+      "dateISO": "REL:-40T10:10:00",
+      "amount": 21.61,
+      "pointsPercent": 2,
+      "iconKey": "ikea"
+    },
+    {
+      "id": "t7",
+      "type": "Credit",
+      "status": "Approved",
+      "transactionName": "Target",
+      "transactionDescription": "Card Purchase, TX",
+      "dateISO": "REL:-45T18:25:00",
+      "amount": 73.58,
+      "pointsPercent": 2,
+      "iconKey": "target"
+    },
+    {
+      "id": "t8",
+      "type": "Credit",
+      "status": "Approved",
+      "transactionName": "Airalo",
+      "transactionDescription": "RBC Bank Debit Card",
+      "dateISO": "REL:-200T12:47:00",
+      "amount": 7.5,
+      "pointsPercent": 1,
+      "iconKey": "globe"
+    },
+    {
+      "id": "t9",
+      "type": "Payment",
+      "status": "Approved",
+      "transactionName": "Payment",
+      "transactionDescription": "Top-up via Debit Card",
+      "dateISO": "REL:-7T08:45:00",
+      "amount": 49.33,
+      "pointsPercent": 1,
+      "iconKey": "bank"
+    },
+    {
+      "id": "t10",
+      "type": "Credit",
+      "status": "Approved",
+      "transactionName": "Uber",
+      "transactionDescription": "Trip payment",
+      "dateISO": "REL:-90T16:05:00",
+      "amount": 18.12,
+      "pointsPercent": 1,
+      "iconKey": "uber"
+    }
+  ]
+}
+

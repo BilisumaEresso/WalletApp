@@ -1,0 +1,17 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Keep the evaluator view consistently “mobile-only” */
+#app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
